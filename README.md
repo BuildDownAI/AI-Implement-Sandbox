@@ -233,3 +233,7 @@ https://ai-implement-sandbox-pr-*.fly.dev/**
 | `PLANNING.md`, `WORKFLOW.md` | AI Implement prompt templates (rendered, not docs) |
 
 See [CLAUDE.md](CLAUDE.md) for architectural conventions used in this repo.
+
+## Live checks
+
+- CON-246: a legacy-mode implementation job stores its model calls.
